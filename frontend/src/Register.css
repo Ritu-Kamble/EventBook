@@ -1,0 +1,94 @@
+.register-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    font-family: Arial, sans-serif;
+}
+
+.register-card {
+    width: 100%;
+    max-width: 450px;
+    background: white;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+}
+
+.register-card h1 {
+    text-align: center;
+    color: #25245a;
+    margin-bottom: 10px;
+}
+
+.register-card>p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 22px;
+}
+
+.register-card form {
+    display: flex;
+    flex-direction: column;
+}
+
+.register-card label {
+    margin-bottom: 7px;
+    font-weight: bold;
+    color: #333;
+}
+
+.register-card input {
+    padding: 12px;
+    margin-bottom: 16px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+.register-card input:focus {
+    border-color: #667eea;
+}
+
+.register-card button {
+    padding: 14px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 8px;
+    background: #667eea;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.register-card button:hover {
+    background: #5145c5;
+}
+
+.register-card .login-link {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.login-link a,
+.register-card .home-link {
+    color: #5145c5;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.register-card .home-link {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+}
+
+@media (max-width: 480px) {
+    .register-card {
+        padding: 25px 20px;
+    }
+}

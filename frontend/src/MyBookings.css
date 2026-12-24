@@ -1,0 +1,233 @@
+.my-bookings-page {
+    min-height: 100vh;
+    background: #f5f6fc;
+    font-family: Arial, sans-serif;
+}
+
+.bookings-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.bookings-logo {
+    color: #5145c5;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.browse-events {
+    padding: 10px 20px;
+    background: #667eea;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.bookings-heading {
+    text-align: center;
+    padding: 50px 20px 30px;
+}
+
+.bookings-heading h1 {
+    color: #25245a;
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.bookings-heading p {
+    color: #666;
+}
+
+.bookings-container {
+    max-width: 950px;
+    margin: auto;
+    padding: 20px;
+}
+
+.booking-card {
+    background: white;
+    border-radius: 14px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+}
+
+.booking-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.booking-label {
+    color: #777;
+    font-size: 12px;
+}
+
+.booking-card-top h3 {
+    color: #5145c5;
+    margin-top: 8px;
+}
+
+.booking-status {
+    background: #e2f8e9;
+    color: #16833b;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.booking-card-body {
+    padding: 20px 0;
+}
+
+.booking-card-body h2 {
+    color: #25245a;
+    margin-bottom: 15px;
+}
+
+.booking-card-body p {
+    color: #666;
+    margin: 10px 0;
+}
+
+.booking-card-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding-top: 18px;
+    border-top: 1px solid #eee;
+}
+
+.booking-card-bottom h3 {
+    color: #5145c5;
+    font-size: 23px;
+}
+
+.booking-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.booking-actions button {
+    border: none;
+    padding: 11px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.2s ease;
+}
+
+.booking-actions button:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+.pay-now-btn {
+    background: #667eea;
+    color: white;
+}
+
+.booking-actions button:not(.pay-now-btn) {
+    background: #fff0f0;
+    color: #d93636;
+}
+
+.booking-actions .paid-status {
+    display: inline-block;
+    background: #e2f8e9;
+    color: #16833b;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.no-bookings {
+    text-align: center;
+    background: white;
+    padding: 50px 20px;
+    border-radius: 14px;
+}
+
+.no-bookings h2 {
+    color: #25245a;
+    margin-bottom: 12px;
+}
+
+.no-bookings p {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.no-bookings a {
+    display: inline-block;
+    padding: 12px 22px;
+    background: #667eea;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+    .bookings-header {
+        padding: 16px 5%;
+    }
+
+    .bookings-logo {
+        font-size: 19px;
+    }
+
+    .browse-events {
+        padding: 9px 12px;
+        font-size: 13px;
+    }
+
+    .bookings-heading {
+        padding: 35px 15px 20px;
+    }
+
+    .bookings-heading h1 {
+        font-size: 28px;
+    }
+
+    .booking-card {
+        padding: 18px;
+    }
+
+    .booking-card-top {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .booking-card-top h3 {
+        font-size: 15px;
+    }
+
+    .booking-card-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .booking-actions {
+        width: 100%;
+        gap: 10px;
+    }
+
+    .booking-actions button {
+        flex: 1;
+        min-width: 120px;
+    }
+}

@@ -1,0 +1,160 @@
+.payment-page {
+    min-height: 100vh;
+    padding: 50px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    font-family: Arial, sans-serif;
+}
+
+.payment-card {
+    width: 100%;
+    max-width: 550px;
+    padding: 35px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+}
+
+.payment-card h1 {
+    text-align: center;
+    color: #25245a;
+    margin-bottom: 10px;
+}
+
+.payment-subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.payment-details {
+    padding: 22px;
+    background: #f5f6fc;
+    border-radius: 12px;
+}
+
+.payment-details h2 {
+    color: #5145c5;
+    margin-bottom: 18px;
+}
+
+.payment-details p {
+    color: #555;
+    margin: 14px 0;
+    line-height: 1.5;
+}
+
+.payment-amount {
+    padding-top: 15px;
+    border-top: 1px solid #ddd;
+}
+
+.payment-actions {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.payment-actions h3 {
+    color: #25245a;
+    margin-bottom: 18px;
+}
+
+.success-payment-btn,
+.failed-payment-btn {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 12px;
+    border: none;
+    border-radius: 9px;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.success-payment-btn {
+    background: #16a34a;
+}
+
+.success-payment-btn:hover {
+    background: #15803d;
+}
+
+.failed-payment-btn {
+    background: #dc3545;
+}
+
+.failed-payment-btn:hover {
+    background: #b91c1c;
+}
+
+.success-payment-btn:disabled,
+.failed-payment-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.payment-result {
+    margin-top: 25px;
+    padding: 20px;
+    background: #f0fdf4;
+    border-radius: 12px;
+    color: #166534;
+    overflow-wrap: anywhere;
+}
+
+.payment-result h2 {
+    margin-bottom: 15px;
+}
+
+.payment-result p {
+    margin: 10px 0;
+}
+
+.payment-result button {
+    margin-top: 15px;
+    padding: 12px 20px;
+    background: #5145c5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.payment-error {
+    margin-top: 20px;
+    padding: 12px;
+    color: #b91c1c;
+    background: #fee2e2;
+    border-radius: 8px;
+}
+
+.back-bookings {
+    display: block;
+    margin-top: 22px;
+    text-align: center;
+    color: #5145c5;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back-bookings:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    .payment-page {
+        padding: 20px 12px;
+    }
+
+    .payment-card {
+        padding: 22px;
+    }
+
+    .payment-card h1 {
+        font-size: 23px;
+    }
+}

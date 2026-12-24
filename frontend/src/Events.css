@@ -1,0 +1,264 @@
+.events-page {
+    min-height: 100vh;
+    background: #f5f6fc;
+    font-family: Arial, sans-serif;
+    padding-bottom: 50px;
+}
+
+/* Header */
+
+.events-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.events-logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #5145c5;
+    text-decoration: none;
+}
+
+.events-login {
+    padding: 10px 24px;
+    background: #667eea;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.events-login:hover {
+    background: #5145c5;
+}
+
+/* Heading */
+
+.events-heading {
+    text-align: center;
+    padding: 55px 20px 30px;
+}
+
+.events-heading h1 {
+    color: #25245a;
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.events-heading p {
+    color: #666;
+    font-size: 16px;
+}
+
+/* Search and Filters */
+
+.events-filters {
+    max-width: 1050px;
+    margin: 10px auto 25px;
+    padding: 28px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+}
+
+.events-filters h2 {
+    color: #25245a;
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+.filter-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.filter-grid input,
+.filter-grid select {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #ddd;
+    border-radius: 9px;
+    font-size: 14px;
+    color: #333;
+    background: #fff;
+    outline: none;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+.filter-grid input:focus,
+.filter-grid select:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.12);
+}
+
+.clear-filter-btn {
+    margin-top: 18px;
+    padding: 11px 22px;
+    background: #5145c5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.clear-filter-btn:hover {
+    background: #3e35a5;
+    transform: translateY(-2px);
+}
+
+.events-result-count {
+    max-width: 1050px;
+    margin: 25px auto 5px;
+    padding: 0 10px;
+    color: #5145c5;
+    font-weight: bold;
+}
+
+/* Events Grid */
+
+.events-list {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.listing-card {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.listing-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.13);
+}
+
+.listing-image {
+    height: 160px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 65px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.listing-info {
+    padding: 22px;
+}
+
+.listing-category {
+    display: inline-block;
+    padding: 6px 12px;
+    background: #eeeaff;
+    color: #5145c5;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.listing-info h2 {
+    margin: 15px 0;
+    color: #25245a;
+    font-size: 21px;
+}
+
+.listing-info p {
+    color: #666;
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.listing-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    gap: 10px;
+}
+
+.listing-bottom h3 {
+    color: #5145c5;
+    font-size: 22px;
+}
+
+.listing-book {
+    padding: 10px 18px;
+    background: #667eea;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.listing-book:hover {
+    background: #5145c5;
+}
+
+/* Loading and Empty Messages */
+
+.events-page>p {
+    text-align: center;
+    color: #666;
+    padding: 15px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+    .events-filters {
+        margin: 10px 15px 25px;
+        padding: 20px;
+    }
+
+    .events-result-count {
+        margin-left: 15px;
+    }
+
+    .events-list {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .events-heading {
+        padding: 35px 15px 25px;
+    }
+
+    .events-heading h1 {
+        font-size: 28px;
+    }
+
+    .events-header {
+        padding: 16px 5%;
+    }
+
+    .events-logo {
+        font-size: 20px;
+    }
+
+    .filter-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .listing-bottom {
+        flex-wrap: wrap;
+    }
+}

@@ -1,0 +1,150 @@
+.event-details-page {
+    min-height: 100vh;
+    background: #f5f6fc;
+    font-family: Arial, sans-serif;
+}
+
+.details-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.details-logo {
+    color: #5145c5;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.back-events {
+    color: #5145c5;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.details-container {
+    max-width: 900px;
+    margin: 45px auto;
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.details-banner {
+    height: 220px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.details-banner span {
+    font-size: 90px;
+}
+
+.details-content {
+    padding: 35px;
+}
+
+.details-category {
+    display: inline-block;
+    padding: 7px 15px;
+    background: #eeeaff;
+    color: #5145c5;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.details-content h1 {
+    color: #25245a;
+    font-size: 32px;
+    margin: 18px 0;
+}
+
+.details-description {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.details-information {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.details-information div {
+    padding: 18px;
+    background: #f7f7ff;
+    border-radius: 10px;
+}
+
+.details-information strong {
+    color: #5145c5;
+}
+
+.details-information p {
+    color: #555;
+    margin-top: 10px;
+}
+
+.details-booking {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 35px;
+    padding-top: 25px;
+    border-top: 1px solid #eee;
+}
+
+.details-booking h2 {
+    color: #5145c5;
+    font-size: 28px;
+}
+
+.details-book-button {
+    padding: 13px 25px;
+    background: #667eea;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.details-book-button:hover {
+    background: #5145c5;
+}
+
+.event-not-found {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.event-not-found a {
+    color: #5145c5;
+}
+
+@media (max-width: 600px) {
+    .details-information {
+        grid-template-columns: 1fr;
+    }
+
+    .details-content {
+        padding: 22px;
+    }
+
+    .details-content h1 {
+        font-size: 25px;
+    }
+
+    .details-booking {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+}

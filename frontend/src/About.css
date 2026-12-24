@@ -1,0 +1,118 @@
+.about-page {
+    min-height: 100vh;
+    background: #f5f6fc;
+    font-family: Arial, sans-serif;
+}
+
+.about-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.about-logo {
+    color: #5145c5;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.about-events-link {
+    background: #667eea;
+    color: white;
+    padding: 11px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.about-hero {
+    text-align: center;
+    padding: 75px 20px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+}
+
+.about-hero h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.about-hero p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.about-content {
+    max-width: 1050px;
+    margin: 45px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.about-card {
+    background: white;
+    padding: 28px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.about-card h2 {
+    color: #5145c5;
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+
+.about-card p {
+    color: #666;
+    line-height: 1.8;
+}
+
+.about-card ul {
+    padding-left: 20px;
+    color: #666;
+}
+
+.about-card li {
+    margin-bottom: 13px;
+    line-height: 1.5;
+}
+
+.about-footer {
+    text-align: center;
+    padding: 45px 20px;
+    background: white;
+}
+
+.about-footer h2 {
+    color: #25245a;
+    margin-bottom: 22px;
+}
+
+.about-footer a {
+    display: inline-block;
+    padding: 13px 25px;
+    background: #667eea;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.about-footer a:hover {
+    background: #5145c5;
+}
+
+@media (max-width: 600px) {
+    .about-hero h1 {
+        font-size: 30px;
+    }
+
+    .about-hero p {
+        font-size: 15px;
+    }
+}
